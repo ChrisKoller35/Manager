@@ -165,6 +165,25 @@ Er darf auch vorschlagen, Regeln zu streichen.
 Im Sonntags-Bericht fragt der Manager Christoph auch, wann sein PC in der kommenden Woche ungefähr morgens und abends
 an ist. Die Antwort gilt für die Woche: Fragen und Arbeiten, die den PC brauchen, plant er in diese Zeiten.
 
+### Woche vom 2026-11-16 (16.-22.11., Pause)
+- Erledigt: Zweite volle Pausenwoche. Nacht-Bot steht seit 8.11. (Zeitplan läuft leer, 0 Aufträge, 0 Kosten),
+  keine Threads gestartet. Christoph hat am 18.11. Lowland am PC starten lassen (PC-Thread) und am 20.11. den Stand
+  der Monster-App prüfen lassen (auf GitHub nichts offen, PC war nicht erreichbar). Spiel-Threads Magic City,
+  Moneyprojekt und Abstieg wurden am 20.11. geschlossen; nach dem «go» starten sie neu. Alle Spiele am PC seit 6.11.
+  nicht nachgezogen (Mine V22, Abstieg V52, Magic City 59a5db6, Lowland 0.68.0 stehen im Repo bereit).
+- Kosten: November bis 22.11. 25.54 von 195 USD (Bot), Plan bis heute 143 USD; Ampel grün. Rund 170 USD bleiben
+  bis Monatsende ungenutzt, wenn der Bot steht.
+- Gut gelaufen: Die tägliche Einzeiler-Meldung kostet nichts und hält den Thread lesbar. Nichts ist in der Pause
+  schiefgelaufen oder von selbst angelaufen.
+- Nicht gut gelaufen: Supabase-Wachhalter weiter rot (seit 31.10.). Fünf Vorschläge (25.10., 8.11., 15.11.) warten
+  weiter auf Antwort; der Sonntags-Block wiederholt sie inzwischen zum dritten Mal.
+- Nächste Woche anders: Nichts, solange die Pause gilt. Nach dem «go»: Threads neu starten, PC nachziehen, Bot mit
+  frischen Aufträgen bestücken.
+- Vorschläge an Christoph (ändern oder streichen):
+  1. **Pausen-Modus im Regelblatt:** Festhalten, dass in einer Pause der Sonntags-Rückblick auf drei Zeilen schrumpft
+     und offene Vorschläge nicht wiederholt werden, sondern gesammelt beim «go» vorgelegt werden. Spart dir Lesezeit.
+  2. Die fünf Vorschläge von 25.10., 8.11. und 15.11. warten weiter.
+
 ### Woche vom 2026-11-09 (9.-15.11., Pause)
 - Erledigt: Ganze Woche Pause auf Christophs Wunsch (8.11.: keine Zeit zum Testen). Nacht-Bot seit 8.11. gestoppt
   (Aufträge ohne Label, Zeitplan läuft leer), null Läufe mit Arbeit, null Kosten. Einzige Ausnahme: Christophs
