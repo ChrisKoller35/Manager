@@ -165,6 +165,15 @@ Er darf auch vorschlagen, Regeln zu streichen.
 Im Sonntags-Bericht fragt der Manager Christoph auch, wann sein PC in der kommenden Woche ungefähr morgens und abends
 an ist. Die Antwort gilt für die Woche: Fragen und Arbeiten, die den PC brauchen, plant er in diese Zeiten.
 
+### Woche vom 2026-12-07 (7.-13.12., Pause)
+- Erledigt: Fünfte Pausenwoche. Nacht-Bot steht seit 8.11. (Zeitplan läuft leer, 0 Aufträge, 0 Kosten), keine Threads,
+  kein Wort von Christoph seit 20.11.
+- Kosten: Dezember bis 13.12. 0.00 von 195 USD (Bot). Ampel grün.
+- Gut gelaufen: Pause hält ohne Zwischenfälle.
+- Nicht gut gelaufen: Supabase-Wachhalter weiter rot (seit 31.10.). Sieben Vorschläge warten auf Antwort.
+- Nächste Woche anders: Nichts, solange die Pause gilt. Beim «go»: Threads neu starten, PC nachziehen, Bot bestücken.
+- Vorschläge an Christoph (ändern oder streichen): Keine neuen. Die sieben Vorschläge von 25.10. bis 29.11. warten.
+
 ### Woche vom 2026-11-30 (30.11.-6.12., Pause)
 - Erledigt: Vierte Pausenwoche. Nacht-Bot steht seit 8.11. (Zeitplan läuft leer, 0 Aufträge, 0 Kosten), keine Threads,
   kein Wort von Christoph seit 20.11. Monatswechsel sauber: November endete bei 25.54 von 195 USD, Dezember zählt ab 0.
